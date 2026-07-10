@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6j7ojb601m3a"]
+
+[ext_resource type="Texture2D" uid="uid://bveos3se2xvyl" path="res://Level/assets/Game over.png" id="1_fanss"]
+[ext_resource type="Script" uid="uid://de781juf3bkln" path="res://Level/cods/game_over.gd" id="1_wd1vj"]
+
+[node name="game over" type="CanvasLayer"]
+script = ExtResource("1_wd1vj")
+
+[node name="GameOver" type="Sprite2D" parent="."]
+position = Vector2(575.00006, 323.99997)
+scale = Vector2(2.0034723, 2.006173)
+texture = ExtResource("1_fanss")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TimeLabel" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 271.0
+offset_right = 600.4348
+offset_bottom = 346.0
+theme_override_font_sizes/font_size = 24
+
+[node name="MenuButton" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 364.0
+offset_right = 638.0
+offset_bottom = 427.0
+theme_override_font_sizes/font_size = 32
+text = "Menu"
+
+[node name="RestartButton" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 449.0
+offset_right = 638.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 32
+text = "Restart"
+
+[connection signal="pressed" from="Control/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="Control/RestartButton" to="." method="_on_restart_button_pressed"]

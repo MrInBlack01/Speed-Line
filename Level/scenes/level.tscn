@@ -1,0 +1,132 @@
+[gd_scene load_steps=22 format=4 uid="uid://c5hjswhvs5olw"]
+
+[ext_resource type="PackedScene" uid="uid://s8f8pm0upvs7" path="res://Level/scenes/bg.tscn" id="1_kbbsa"]
+[ext_resource type="Script" uid="uid://b07we160h67rj" path="res://Level/cods/level.gd" id="1_mhc2u"]
+[ext_resource type="PackedScene" uid="uid://bjxirsdx1u811" path="res://Playr/scenes/playr.tscn" id="2_dsnam"]
+[ext_resource type="Texture2D" uid="uid://cgd85f45imnyj" path="res://Level/assets/bloke.png" id="3_dsnam"]
+[ext_resource type="PackedScene" uid="uid://c5j8c5p8fdrdr" path="res://Playr/scenes/bot.tscn" id="5_iowoh"]
+[ext_resource type="PackedScene" uid="uid://bd708kdjwjj34" path="res://Level/scenes/ston.tscn" id="5_vx81h"]
+[ext_resource type="PackedScene" uid="uid://dyeucby7ufll6" path="res://Level/scenes/finesh.tscn" id="7_vx81h"]
+[ext_resource type="AudioStream" uid="uid://buwog7tng2lsx" path="res://Level/music/Запись 2025-11-23 003803.mp3" id="8_r30v8"]
+[ext_resource type="Texture2D" uid="uid://yslxpl32djlp" path="res://Level/assets/pause.png" id="9_i8mna"]
+[ext_resource type="Texture2D" uid="uid://bbf6shi8l63cp" path="res://Level/assets/pause2.png" id="10_u28f2"]
+[ext_resource type="PackedScene" uid="uid://b20jfbrogegfl" path="res://Level/scenes/pause_menu.tscn" id="11_u28f2"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mhc2u"]
+texture = ExtResource("3_dsnam")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_xlk8l"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_mhc2u")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xlk8l"]
+texture = ExtResource("3_dsnam")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_iowoh"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_xlk8l")
+
+[sub_resource type="GDScript" id="GDScript_mhc2u"]
+script/source = "extends Timer
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kcj2c"]
+texture = ExtResource("9_i8mna")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7prxs"]
+texture = ExtResource("10_u28f2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jpw1o"]
+texture = ExtResource("10_u28f2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t8hlj"]
+texture = ExtResource("10_u28f2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ekamo"]
+texture = ExtResource("10_u28f2")
+
+[node name="level" type="Node2D"]
+script = ExtResource("1_mhc2u")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+visible = false
+top_level = true
+tile_map_data = PackedByteArray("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AAD//wkAAAAAAAAAAAD//wgAAAAAAAAAAAD//wcAAAAAAAAAAAD//wYAAAAAAAAAAAD//wUAAAAAAAAAAAD//wQAAAAAAAAAAAD//wMAAAAAAAAAAAD//wIAAAAAAAAAAAD//wEAAAAAAAAAAAD//wAAAAAAAAAAAAD/////AAAAAAAAAABIACYAAAAAAAAAAABIACUAAAAAAAAAAABIACQAAAAAAAAAAABIACMAAAAAAAAAAABIACIAAAAAAAAAAABIACEAAAAAAAAAAABIACAAAAAAAAAAAABIAB8AAAAAAAAAAABIAB4AAAAAAAAAAABIAB0AAAAAAAAAAABIABwAAAAAAAAAAABIABsAAAAAAAAAAABIABoAAAAAAAAAAABIABkAAAAAAAAAAABIABgAAAAAAAAAAABIABcAAAAAAAAAAABIABYAAAAAAAAAAABIABUAAAAAAAAAAABIABQAAAAAAAAAAABIABMAAAAAAAAAAABIABIAAAAAAAAAAABIABEAAAAAAAAAAABIABAAAAAAAAAAAABIAA8AAAAAAAAAAABIAA4AAAAAAAAAAABIAA0AAAAAAAAAAABIAAwAAAAAAAAAAABIAAsAAAAAAAAAAABIAAoAAAAAAAAAAABIAAUAAAAAAAAAAABIAAQAAAAAAAAAAABIAAMAAAAAAAAAAABIAAIAAAAAAAAAAABIAAAAAAAAAAAAAABIAAEAAAAAAAAAAABIAAYAAAAAAAAAAABIAAcAAAAAAAAAAABIAAgAAAAAAAAAAABIAAkAAAAAAAAAAAD+/ycAAAABAAAAAAD9/ycAAAABAAAAAAD8/ycAAAABAAAAAAD7/ycAAAABAAAAAAD6/ycAAAABAAAAAAD5/ycAAAABAAAAAAD4/ycAAAABAAAAAAD3/ycAAAABAAAAAAD2/ycAAAABAAAAAAD1/ycAAAABAAAAAAD0/ycAAAABAAAAAADz/ycAAAABAAAAAADy/ycAAAABAAAAAADx/ycAAAABAAAAAADw/ycAAAABAAAAAADv/ycAAAABAAAAAADu/ycAAAABAAAAAADt/ycAAAABAAAAAADt/ygAAAABAAAAAADu/ygAAAABAAAAAADv/ygAAAABAAAAAADw/ygAAAABAAAAAADx/ygAAAABAAAAAADy/ygAAAABAAAAAADz/ygAAAABAAAAAAD0/ygAAAABAAAAAAD1/ygAAAABAAAAAAD2/ygAAAABAAAAAAD3/ygAAAABAAAAAAD4/ygAAAABAAAAAAD5/ygAAAABAAAAAAD6/ygAAAABAAAAAAD7/ygAAAABAAAAAAD8/ygAAAABAAAAAAD9/ygAAAABAAAAAAD+/ygAAAABAAAAAADs/ygAAAABAAAAAADs/ycAAAABAAAAAADr/ycAAAABAAAAAADq/ycAAAABAAAAAADp/ycAAAABAAAAAADo/ycAAAABAAAAAADn/ycAAAABAAAAAADm/ycAAAABAAAAAADm/ygAAAABAAAAAADl/ygAAAABAAAAAADl/ycAAAABAAAAAADn/ygAAAABAAAAAADo/ygAAAABAAAAAADp/ygAAAABAAAAAADq/ygAAAABAAAAAADr/ygAAAABAAAAAAA=")
+tile_set = SubResource("TileSet_xlk8l")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="."]
+visible = false
+tile_map_data = PackedByteArray("AAAfABkAAAAAAAAAAAAfABoAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_iowoh")
+
+[node name="BG" parent="." instance=ExtResource("1_kbbsa")]
+
+[node name="ston" parent="." instance=ExtResource("5_vx81h")]
+position = Vector2(1488, 605)
+
+[node name="bot" parent="." instance=ExtResource("5_iowoh")]
+position = Vector2(76, 532)
+
+[node name="playr" parent="." instance=ExtResource("2_dsnam")]
+position = Vector2(88, 538)
+disable_mode = 1
+
+[node name="GameTimer" type="Timer" parent="."]
+one_shot = true
+script = SubResource("GDScript_mhc2u")
+
+[node name="TimerLabel" type="Label" parent="."]
+offset_left = 994.0
+offset_right = 1151.0
+offset_bottom = 95.0
+theme_override_colors/font_color = Color(0.16206557, 0.1620656, 0.16206557, 1)
+theme_override_colors/font_shadow_color = Color(3.395796, 2.596904, 2.2586758, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+
+[node name="finesh" parent="." instance=ExtResource("7_vx81h")]
+position = Vector2(1256, 505)
+
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_r30v8")
+volume_db = 1.0
+autoplay = true
+
+[node name="PauseButton" type="Button" parent="."]
+offset_left = 1091.0
+offset_top = 6.0
+offset_right = 1146.0
+offset_bottom = 61.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_kcj2c")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7prxs")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jpw1o")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_t8hlj")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ekamo")
+
+[node name="pause menu" parent="." instance=ExtResource("11_u28f2")]

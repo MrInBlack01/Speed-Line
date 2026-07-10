@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bd708kdjwjj34"]
+
+[ext_resource type="Script" uid="uid://bqjh1sklvxsob" path="res://Level/cods/ston.gd" id="1_cp6v4"]
+[ext_resource type="Texture2D" uid="uid://0h02dv23nvmx" path="res://Level/assets/ston.png" id="2_cp6v4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cp6v4"]
+size = Vector2(45, 45)
+
+[node name="ston" type="Area2D"]
+script = ExtResource("1_cp6v4")
+
+[node name="Ston" type="Sprite2D" parent="."]
+position = Vector2(-2, -9)
+texture = ExtResource("2_cp6v4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_cp6v4")

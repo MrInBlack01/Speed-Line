@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://buwog7tng2lsx"
+path="res://.godot/imported/Запись 2025-11-23 003803.mp3-98afc96e29595fb5c7ce7b1561e0baaf.mp3str"
+
+[deps]
+
+source_file="res://Level/music/Запись 2025-11-23 003803.mp3"
+dest_files=["res://.godot/imported/Запись 2025-11-23 003803.mp3-98afc96e29595fb5c7ce7b1561e0baaf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

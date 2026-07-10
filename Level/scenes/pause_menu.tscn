@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://b20jfbrogegfl"]
+
+[ext_resource type="Script" uid="uid://5hmhovvdxj2a" path="res://Level/cods/pause_menu.gd" id="1_gxqyl"]
+
+[node name="pause menu" type="CanvasLayer"]
+script = ExtResource("1_gxqyl")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="MusicSlider" type="HSlider" parent="HBoxContainer"]
+layout_mode = 2

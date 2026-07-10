@@ -1,0 +1,171 @@
+[gd_scene load_steps=33 format=3 uid="uid://dpg754jfkbroo"]
+
+[ext_resource type="Texture2D" uid="uid://dyyqwbr8mppaa" path="res://Menu/assets/fon_menu.png" id="1_arwwf"]
+[ext_resource type="Script" uid="uid://calvk0b04xdkn" path="res://Menu/cod/menu.gd" id="1_q654r"]
+[ext_resource type="Texture2D" uid="uid://bj3tb27kjn5jh" path="res://Menu/assets/butan_play1.png" id="2_1gybm"]
+[ext_resource type="Texture2D" uid="uid://egdp7qltqoru" path="res://Menu/assets/butan_play2.png" id="3_1gybm"]
+[ext_resource type="Texture2D" uid="uid://bfiwqpbtwcu73" path="res://Menu/assets/butan_quet1.png" id="4_x1uy0"]
+[ext_resource type="Texture2D" uid="uid://bt7v0sbf3ronc" path="res://Menu/assets/butan_quet2.png" id="5_q654r"]
+[ext_resource type="Texture2D" uid="uid://ck8koehkc6b3r" path="res://Menu/assets/Info.png" id="7_wccli"]
+[ext_resource type="Texture2D" uid="uid://dim3fu6uthhkb" path="res://Menu/assets/Info2.png" id="8_y4udp"]
+[ext_resource type="Texture2D" uid="uid://bwde27dgnauj1" path="res://Menu/assets/Time.png" id="9_20mbr"]
+[ext_resource type="Texture2D" uid="uid://hya0h028olj3" path="res://Menu/assets/fon_info.png" id="10_y4udp"]
+[ext_resource type="Texture2D" uid="uid://dbm3qmmqko4wc" path="res://Menu/assets/exit.png" id="11_y1c6h"]
+[ext_resource type="Texture2D" uid="uid://bo0f1yr5fndxe" path="res://Menu/assets/exit2.png" id="12_f036y"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_04sv5"]
+texture = ExtResource("2_1gybm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q654r"]
+texture = ExtResource("3_1gybm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wccli"]
+texture = ExtResource("3_1gybm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y4udp"]
+texture = ExtResource("3_1gybm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x1uy0"]
+texture = ExtResource("3_1gybm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nvldt"]
+texture = ExtResource("4_x1uy0")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_20mbr"]
+texture = ExtResource("5_q654r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y1c6h"]
+texture = ExtResource("5_q654r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f036y"]
+texture = ExtResource("5_q654r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_np8eg"]
+texture = ExtResource("5_q654r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_87p5w"]
+texture = ExtResource("7_wccli")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_amnrr"]
+texture = ExtResource("8_y4udp")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wndej"]
+texture = ExtResource("8_y4udp")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yeqi7"]
+texture = ExtResource("8_y4udp")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7pn5u"]
+texture = ExtResource("8_y4udp")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1oai2"]
+texture = ExtResource("11_y1c6h")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_efs3j"]
+texture = ExtResource("12_f036y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_akl22"]
+texture = ExtResource("12_f036y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tdoos"]
+texture = ExtResource("12_f036y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rfod8"]
+texture = ExtResource("12_f036y")
+
+[node name="menu" type="Node2D"]
+script = ExtResource("1_q654r")
+
+[node name="FonMenu" type="Sprite2D" parent="."]
+position = Vector2(575.7778, 324)
+scale = Vector2(2.006173, 2.006173)
+texture = ExtResource("1_arwwf")
+
+[node name="play" type="Button" parent="."]
+offset_left = 601.0
+offset_top = 191.0
+offset_right = 1009.7575
+offset_bottom = 332.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_04sv5")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_q654r")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wccli")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_y4udp")
+theme_override_styles/focus = SubResource("StyleBoxTexture_x1uy0")
+
+[node name="quit" type="Button" parent="."]
+offset_left = 601.0
+offset_top = 424.0
+offset_right = 1009.758
+offset_bottom = 565.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_nvldt")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_20mbr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_y1c6h")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_f036y")
+theme_override_styles/focus = SubResource("StyleBoxTexture_np8eg")
+
+[node name="info" type="Button" parent="."]
+offset_left = 928.0
+offset_top = 337.0
+offset_right = 1010.0
+offset_bottom = 419.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_87p5w")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_amnrr")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wndej")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_yeqi7")
+theme_override_styles/focus = SubResource("StyleBoxTexture_7pn5u")
+
+[node name="Time" type="Sprite2D" parent="."]
+position = Vector2(762.00006, 378)
+scale = Vector2(1.6100001, 1.1714286)
+texture = ExtResource("9_20mbr")
+
+[node name="BestTimeLabel" type="Label" parent="."]
+offset_left = 689.0
+offset_top = 360.0
+offset_right = 920.0
+offset_bottom = 435.0
+theme_override_font_sizes/font_size = 28
+
+[node name="FonInfo" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(575, 326)
+scale = Vector2(1.851852, 1.8518519)
+texture = ExtResource("10_y4udp")
+
+[node name="Button" type="Button" parent="FonInfo"]
+offset_left = 249.47998
+offset_top = -172.26
+offset_right = 293.75995
+offset_bottom = -127.98003
+theme_override_styles/normal = SubResource("StyleBoxTexture_1oai2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_efs3j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_akl22")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_tdoos")
+theme_override_styles/focus = SubResource("StyleBoxTexture_rfod8")
+
+[node name="Label" type="Label" parent="FonInfo"]
+offset_left = -267.83997
+offset_top = -150.12
+offset_right = 438.16003
+offset_bottom = 210.88
+theme_override_font_sizes/font_size = 12
+text = "Speed Line:
+
+Run. Jump. Survive.
+Your opponent is a ruthless bot that gets faster every second.
+
+One goal: DO NOT LET IT LEAVE YOUR VISIBILITY!
+One rule: THE FIRST TO GIVE UP IS THE LOSER!
+
+Features:
+🎮 Simple controls
+📈 Progressive difficulty
+🏆 High score system
+💨 Exciting pace
+                         
+The game was created by MrInBlack01     The game is sponsored by one pack of dumplings :)"
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="info" to="." method="_on_info_pressed"]
+[connection signal="pressed" from="FonInfo/Button" to="." method="_on_button_pressed"]

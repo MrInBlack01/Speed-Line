@@ -1,0 +1,45 @@
+# Godot 4+ specific ignores
+.godot/
+android/
+
+# Импортированные ресурсы (кеш текстур/звуков)
+.import/
+
+# Миниатюры (превью файлов)
+.thumbnails/
+
+# Файлы экспорта (настройки сборки)
+export_presets.cfg
+export_presets.cfg.*
+
+# Готовые собранные игры (бинарники)
+export/
+exports/
+build/
+bin/
+out/
+*.exe
+*.pck
+*.zip
+*.dmg
+*.apk
+*.aab
+*.ipa
+*.x86_64
+*.wasm
+
+# Временные файлы редактора
+*.tmp
+*.log
+editor.cfg
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы IDE (если используете)
+.vscode/
+.idea/
+*.swp
+*.swo
